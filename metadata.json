@@ -1,0 +1,6 @@
+{
+  "name": "Jannat",
+  "description": "Personal AI voice and mobile control assistant that understands Hinglish, Hindi, and English commands, opens apps, controls device actions, and runs in the background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

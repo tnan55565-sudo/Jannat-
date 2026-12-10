@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Jannat</string>
+    <string name="jannat_tagline">Your Personal AI Voice &amp; Mobile Assistant</string>
+    <string name="nav_assistant">Jannat</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_idle">Tap orb or say a command</string>
+    <string name="status_listening">Jannat is listening…</string>
+    <string name="status_thinking">Jannat is thinking…</string>
+    <string name="status_speaking">Jannat is speaking…</string>
+
+    <string name="input_placeholder">Bolo ya likho… e.g. \"YouTube kholo\"</string>
+    <string name="send_command_cd">Send command to Jannat</string>
+    <string name="mic_button_cd">Speak to Jannat</string>
+    <string name="stop_speaking_cd">Stop speaking</string>
+    <string name="jannat_orb_cd">Jannat AI voice orb</string>
+
+    <string name="bg_mode_title">Background Voice Mode</string>
+    <string name="bg_mode_subtitle">Jannat keeps listening and talking even when minimized</string>
+    <string name="bg_service_active">Background Active</string>
+    <string name="bg_service_inactive">Background Off</string>
+
+    <string name="notification_channel_name">Jannat Background Assistant</string>
+    <string name="notification_channel_desc">Keeps Jannat ready to listen and reply in the background</string>
+    <string name="notification_title">Jannat AI Assistant</string>
+    <string name="notification_action_listen">Listen</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="permission_mic_title">Microphone Permission Needed</string>
+    <string name="permission_mic_desc">Jannat needs microphone access to hear your voice commands and talk in the background.</string>
+    <string name="permission_grant">Allow Microphone</string>
+
+    <string name="error_no_internet">Could not reach Jannat AI. Check your connection and try again.</string>
+    <string name="empty_history_title">Namaste! Main Jannat hoon.</string>
+    <string name="empty_history_subtitle">Mujhse baat karein ya koi command dein — jaise \"Flashlight on karo\", \"YouTube kholo\", ya \"Battery kitni hai?\"</string>
+</resources>
